@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Advanced Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🌤️ Weather Dashboard</h1>
+      <div class="actions">
+        <button id="theme-toggle">🌗 Toggle Theme</button>
+        <button id="location-btn">📍 Current Location</button>
+      </div>
+    </header>
+
+    <section class="search">
+      <input type="text" id="city-input" placeholder="Enter city name..." />
+      <button id="search-btn">Search</button>
+    </section>
+
+    <section class="recent">
+      <h3>Recent Searches</h3>
+      <ul id="recent-list"></ul>
+    </section>
+
+    <section class="weather-card" id="current-weather">
+      <h2>Current Weather</h2>
+      <div id="weather-info">Search a city or use location</div>
+    </section>
+
+    <section class="forecast">
+      <h2>5-Day Forecast</h2>
+      <div id="forecast-container"></div>
+    </section>
+
+    <section class="chart-section">
+      <h2>Temperature Trend</h2>
+      <canvas id="tempChart"></canvas>
+    </section>
+
+    <footer>
+      <p>Built with ❤️ using OpenWeather API, Chart.js, and JavaScript</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+    
